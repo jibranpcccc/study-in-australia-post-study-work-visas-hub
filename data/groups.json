@@ -1,5 +1,24 @@
 [
   {
+    "id": "study-in-australia-post-study-work-visas-hub-telegram-17",
+    "title": "r/digitalnomad Global Travelers",
+    "platform": "Reddit",
+    "category": "Fellowships & Grants",
+    "memberCount": "39,000+ members",
+    "description": "Curated daily alerts on fully-funded international scholarships, government grants, and postdoctoral fellowships.",
+    "joinUrl": "https://www.reddit.com/r/digitalnomad/",
+    "tags": [
+      "scholarships",
+      "telegram",
+      "fellowships",
+      "funding"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "study-in-australia-post-study-work-visas-hub-discord-16",
     "title": "Global Scholars Telegram Channel",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -416,24 +435,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "study-in-australia-post-study-work-visas-hub-telegram-17",
-    "title": "r/digitalnomad Global Travelers",
-    "platform": "Reddit",
-    "category": "Fellowships & Grants",
-    "memberCount": "39,000+ members",
-    "description": "Curated daily alerts on fully-funded international scholarships, government grants, and postdoctoral fellowships.",
-    "joinUrl": "https://www.reddit.com/r/digitalnomad/",
-    "tags": [
-      "scholarships",
-      "telegram",
-      "fellowships",
-      "funding"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "study-in-australia-post-study-work-visas-hub-reddit-18",
