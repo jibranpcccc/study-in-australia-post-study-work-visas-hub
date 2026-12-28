@@ -1,5 +1,24 @@
 [
   {
+    "id": "study-in-australia-post-study-work-visas-hub-telegram-22",
+    "title": "Nomad List Community Hub",
+    "platform": "Forum",
+    "category": "Remote Careers",
+    "memberCount": "68,000+ members",
+    "description": "Daily verified global remote openings for software engineers, product managers, and designers.",
+    "joinUrl": "https://nomadlist.com",
+    "tags": [
+      "remote-jobs",
+      "telegram",
+      "careers",
+      "tech"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "study-in-australia-post-study-work-visas-hub-discord-21",
     "title": "Remote Tech Jobs Channel",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -511,24 +530,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "study-in-australia-post-study-work-visas-hub-telegram-22",
-    "title": "Nomad List Community Hub",
-    "platform": "Forum",
-    "category": "Remote Careers",
-    "memberCount": "68,000+ members",
-    "description": "Daily verified global remote openings for software engineers, product managers, and designers.",
-    "joinUrl": "https://nomadlist.com",
-    "tags": [
-      "remote-jobs",
-      "telegram",
-      "careers",
-      "tech"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "study-in-australia-post-study-work-visas-hub-forum-23",
